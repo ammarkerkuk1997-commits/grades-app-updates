@@ -1,7 +1,1 @@
-{
-    "version":  "2.0.1",
-    "versionCode":  6,
-    "downloadUrl":  "https://github.com/ammarkerkuk1997-commits/grades-app-updates/releases/download/v1.4.0/grades-app.exe",
-    "apkUrl":  "https://github.com/ammarkerkuk1997-commits/grades-app-updates/releases/download/v1.4.0/app-debug.apk",
-    "notes":  ""
-}
+{"version":"2.0.1","versionCode":6,"notes":"إدارة السنوات الدراسية والمواد وتغيير اسم المدرسة والمزامنة مع Firebase","apkUrl":"https://github.com/ammarkerkuk1997-commits/grades-app-updates/releases/download/v2.0.1/app-debug.apk","downloadUrl":"https://github.com/ammarkerkuk1997-commits/grades-app-updates/releases/download/v2.0.1/grades-app.exe"}
